@@ -81,10 +81,7 @@ public final class FrontFlashlightTileService extends TileService {
                     .start();
 
             return process.waitFor() == 0;
-        } catch (IOException e) {
-            return false;
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
+        } catch (Exception e) {
             return false;
         }
     }
