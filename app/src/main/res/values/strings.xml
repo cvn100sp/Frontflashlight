@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Front flashlight</string>
+    <string name="tile_front_flashlight">Front flashlight</string>
+    <string name="tile_on">Front flashlight: on</string>
+    <string name="tile_off">Front flashlight: off</string>
+    <string name="tile_root_error">Front flashlight: root access failed</string>
 </resources>
