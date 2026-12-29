@@ -10,4 +10,8 @@
     <string name="widget_on">Front LED is on</string>
     <string name="widget_off">Front LED is off</string>
     <string name="widget_error">Root access failed</string>
+    <string name="rear_widget_title">Main flashlight</string>
+    <string name="rear_camera_permission_denied">Camera permission is required to use the flashlight</string>
+    <string name="rear_flash_unavailable">No camera flash is available</string>
+    <string name="rear_flash_error">Could not control the flashlight</string>
 </resources>

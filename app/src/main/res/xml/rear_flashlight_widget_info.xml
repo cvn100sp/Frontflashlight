@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/rear_widget_title"
+    android:initialLayout="@layout/widget_rear_flashlight"
+    android:minWidth="64dp"
+    android:minHeight="64dp"
+    android:minResizeWidth="64dp"
+    android:minResizeHeight="64dp"
+    android:resizeMode="none"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />
