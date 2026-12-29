@@ -14,7 +14,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 /**
- * Home-screen widget for the extended front LED.
+ * Minimal home-screen widget: a single flashlight icon toggles the front LED.
  *
  * The LED state is cached locally because the sysfs node is not guaranteed
  * to be readable by an unprivileged application.
@@ -112,25 +112,10 @@ public final class FrontFlashlightWidgetProvider extends AppWidgetProvider {
             AppWidgetManager manager,
             int appWidgetId
     ) {
-        SharedPreferences prefs =
-                context.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
-        boolean enabled = prefs.getBoolean(KEY_ENABLED, false);
-        boolean error = prefs.getBoolean(KEY_ERROR, false);
-
         RemoteViews views = new RemoteViews(
                 context.getPackageName(),
                 R.layout.widget_front_flashlight
         );
-
-        views.setTextViewText(R.id.widget_status,
-                context.getString(error
-                        ? R.string.widget_error
-                        : enabled ? R.string.widget_on : R.string.widget_off));
-
-        views.setTextViewText(R.id.widget_toggle,
-                context.getString(enabled
-                        ? R.string.widget_turn_off
-                        : R.string.widget_turn_on));
 
         Intent intent = new Intent(context, FrontFlashlightWidgetProvider.class)
                 .setAction(ACTION_TOGGLE);
@@ -140,7 +125,7 @@ public final class FrontFlashlightWidgetProvider extends AppWidgetProvider {
                 intent,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
         );
-        views.setOnClickPendingIntent(R.id.widget_toggle, pendingIntent);
+        views.setOnClickPendingIntent(R.id.widget_icon, pendingIntent);
 
         manager.updateAppWidget(appWidgetId, views);
     }
