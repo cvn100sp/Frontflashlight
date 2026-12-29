@@ -3,16 +3,12 @@ package zte.a6.frontflashlight;
 import android.app.PendingIntent;
 import android.appwidget.AppWidgetManager;
 import android.appwidget.AppWidgetProvider;
-import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.widget.RemoteViews;
 
 /** A single widget with independent controls for the front LED and rear camera flash. */
 public final class DualFlashlightWidgetProvider extends AppWidgetProvider {
-
-    private static final String ACTION_FRONT =
-            "zte.a6.frontflashlight.action.DUAL_FRONT_TOGGLE";
 
     @Override
     public void onUpdate(
@@ -52,15 +48,4 @@ public final class DualFlashlightWidgetProvider extends AppWidgetProvider {
         }
     }
 
-    public static void refresh(Context context) {
-        AppWidgetManager manager = AppWidgetManager.getInstance(context);
-        ComponentName component = new ComponentName(
-                context,
-                DualFlashlightWidgetProvider.class
-        );
-        int[] ids = manager.getAppWidgetIds(component);
-        if (ids.length > 0) {
-            new DualFlashlightWidgetProvider().onUpdate(context, manager, ids);
-        }
-    }
 }
