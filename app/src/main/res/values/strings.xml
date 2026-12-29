@@ -4,4 +4,10 @@
     <string name="tile_on">Front flashlight: on</string>
     <string name="tile_off">Front flashlight: off</string>
     <string name="tile_root_error">Front flashlight: root access failed</string>
+    <string name="widget_title">Front flashlight</string>
+    <string name="widget_turn_on">Turn on</string>
+    <string name="widget_turn_off">Turn off</string>
+    <string name="widget_on">Front LED is on</string>
+    <string name="widget_off">Front LED is off</string>
+    <string name="widget_error">Root access failed</string>
 </resources>
