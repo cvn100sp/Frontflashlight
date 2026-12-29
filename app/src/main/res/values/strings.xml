@@ -14,4 +14,7 @@
     <string name="rear_camera_permission_denied">Camera permission is required to use the flashlight</string>
     <string name="rear_flash_unavailable">No camera flash is available</string>
     <string name="rear_flash_error">Could not control the flashlight</string>
+    <string name="dual_widget_title">Front and main flashlights</string>
+    <string name="dual_front_label">Front</string>
+    <string name="dual_rear_label">Main</string>
 </resources>
