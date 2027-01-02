@@ -20,15 +20,16 @@
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:contentDescription="@string/dual_front_label"
-            android:src="@drawable/ic_widget_flashlight"
-            android:scaleType="fitCenter" />
+            android:scaleType="fitCenter"
+            android:src="@drawable/outline_nest_cam_indoor_24"
+            android:tint="#FFFFFF" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/dual_front_label"
-            android:textSize="12sp"
-            android:textColor="#FF202124" />
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
     </LinearLayout>
 
     <LinearLayout
@@ -44,7 +45,8 @@
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:contentDescription="@string/dual_rear_label"
-            android:src="@drawable/ic_widget_flashlight"
+            android:src="@drawable/outline_flashlight_on_24"
+            android:tint="#FFFFFF"
             android:scaleType="fitCenter" />
 
         <TextView
@@ -52,6 +54,6 @@
             android:layout_height="wrap_content"
             android:text="@string/dual_rear_label"
             android:textSize="12sp"
-            android:textColor="#FF202124" />
+            android:textColor="#FFFFFF" />
     </LinearLayout>
 </LinearLayout>

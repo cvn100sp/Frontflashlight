@@ -11,6 +11,7 @@
         android:layout_height="match_parent"
         android:padding="16dp"
         android:contentDescription="@string/rear_widget_title"
-        android:src="@drawable/ic_widget_flashlight"
+        android:src="@drawable/outline_flashlight_on_24"
+        android:tint="#FFFFFF"
         android:scaleType="fitCenter" />
 </FrameLayout>

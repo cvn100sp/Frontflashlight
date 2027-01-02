@@ -23,7 +23,7 @@ public final class FrontFlashlightTileService extends TileService {
 
         Tile tile = getQsTile();
         if (tile != null) {
-            tile.setLabel(getString(R.string.tile_front_flashlight));
+            tile.setLabel(getString(R.string.tile_off));
             if (tile.getState() == Tile.STATE_UNAVAILABLE) {
                 tile.setState(Tile.STATE_INACTIVE);
             }
